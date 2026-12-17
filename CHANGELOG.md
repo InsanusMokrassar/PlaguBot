@@ -3,7 +3,6 @@
 ## 15.0.0
 
 * Add `https://repo.kotlin.link` to Maven repositories.
-
 * `Versions`:
     * `sqlite`: `3.53.4.0` -> `3.55.0.0`
     * `dokka`: `2.2.0` -> `2.3.1`
