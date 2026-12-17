@@ -1,19 +1,19 @@
 [versions]
 
-kt = "2.4.21"
-kt-serialization = "1.11.0"
+kt = "2.5.0"
+kt-serialization = "1.13.0"
 kt-coroutines = "1.11.0"
 
-microutils = "0.32.0"
-tgbotapi = "37.1.0"
-ktor = "3.6.0"
+microutils = "0.33.2"
+tgbotapi = "38.1.0"
+ktor = "3.6.2"
 
-ksp = "2.3.11"
+ksp = "2.3.15"
 
-jb-exposed = "1.5.1"
-jb-dokka = "2.2.0"
+jb-exposed = "1.6.2"
+jb-dokka = "2.3.1"
 
-sqlite = "3.53.4.0"
+sqlite = "3.55.0.0"
 
 gh-release = "2.5.2"
 

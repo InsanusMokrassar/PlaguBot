@@ -36,6 +36,7 @@ allprojects {
         mavenLocal()
         maven { url "https://nexus.inmo.dev/repository/maven-releases/" }
         maven { url 'https://jitpack.io' }
+        maven { url 'https://repo.kotlin.link' }
     }
 }
 
