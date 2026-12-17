@@ -8,7 +8,7 @@ microutils = "0.33.2"
 tgbotapi = "38.1.0"
 ktor = "3.6.2"
 
-ksp = "2.3.16"
+ksp = "2.3.15"
 
 jb-exposed = "1.6.2"
 jb-dokka = "2.3.1"
